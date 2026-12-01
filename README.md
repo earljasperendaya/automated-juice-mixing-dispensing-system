@@ -31,7 +31,47 @@ The project was developed using Mitsubishi GX Works2 for PLC programming and GT 
 
 ## System Operation
 
-*Detailed process sequence and system flowchart to be documented.*
+The system operates in two modes: Standard Process and Multi-Cycle Process. Both modes automate tank filling, juice mixing, and bottle dispensing through PLC-controlled sequencing.
+
+### 1. Standard Process
+
+The standard process begins when the operator presses the START button (X0). The system sets the mixing duration to 10 seconds and initializes the process without additional mixing loops. The GREEN LIGHT (Y7) turns on to indicate that the system is active, and the INLET VALVE (Y1) extends to fill the tank.
+
+When the tank reaches its full level, LEVEL SENSOR 1 (X10) detects the condition, and the inlet valve retracts to close (Y2). After a 2-second delay, the DC MOTOR (Y5) starts and mixes the juice for 10 seconds.
+
+After mixing, the DRAIN/DISPENSE VALVE (Y3) opens to dispense juice from the tank into the bottle positioned on the conveyor (Y11). Each bottle is filled with approximately 10% of the tank's juice. Once dispensing is completed for a bottle, the valve closes (Y4), and the conveyor moves for 2 seconds to position the next empty bottle.
+
+The dispensing sequence repeats until the tank is empty. LEVEL SENSOR 2 (X11) detects the empty condition, and the drain/dispense valve closes (Y4). The system resets its parameters and returns to its ready state.
+
+### 2. Multi-Cycle Process
+
+The multi-cycle process follows the same filling and dispensing sequence as the standard process, but allows the operator to select the mixing duration and the number of mixing cycles before starting.
+
+The operator selects the desired mixing duration using one of the following buttons:
+
+| Input | Mixing Duration |
+|---|---|
+| X5 | 3 seconds |
+| X6 | 5 seconds |
+| X7 | 8 seconds |
+
+Each press of a mixing-time selection button also increments the LOOP counter by one. Once the desired settings are selected, the operator presses START (X0) to begin the process.
+
+After the tank is filled and the initial delay is completed, the DC MOTOR performs the selected mixing duration. Instead of immediately dispensing the juice, the system repeats the mixing operation until the LOOP counter reaches zero. Once all selected mixing cycles are completed, the system proceeds with bottle dispensing, following the same sequence used in the standard process.
+
+### 3. Stop, Emergency Stop, and Reset Functions
+
+**STOP (X1):** Pauses the current process and turns on the RED LIGHT (Y10) to indicate that the machine is inactive. When the START button (X0) is pressed again, the process resumes from where it was paused.
+
+**E-STOP (X2):** Immediately stops the process and activates the RED LIGHT (Y10) and BUZZER (Y6) to indicate an emergency condition.
+
+**RESET/HOMING (X4):** Resets the system parameters and closes any open valves. The reset/homing function can be activated regardless of whether the emergency stop has been released.
+
+### 4. PLC Trainer Implementation Note
+
+During implementation on the physical PLC trainer, the STOP push button (X1) uses a normally closed (NC) physical contact. The input is energized when the trainer is powered on and de-energizes when the button is pressed.
+
+To accommodate this input behavior, the X1 contact in the ladder program was changed from an NC contact to an NO contact before uploading the program to the trainer. This allows the rung to remain active while X1 is energized and open when the STOP button is pressed, enabling the intended stop function.
 
 ## PLC Program
 
