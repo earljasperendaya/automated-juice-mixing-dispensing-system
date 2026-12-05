@@ -31,6 +31,72 @@ The project was developed using Mitsubishi GX Works2 for PLC programming and GT 
 
 ## System Operation
 
+
+## System Flowchart
+
+
+## System Flowchart
+
+The following flowchart illustrates the main operating sequence of the automated juice mixing and bottle dispensing system, including standard operation, multi-cycle mixing, bottle dispensing, and system reset.
+
+### Main Operating Sequence
+
+```mermaid
+flowchart TD
+    A([System Ready]) --> B{Mixing settings selected?}
+
+    B -- No --> C[Set default mixing time to 10 seconds<br/>Loop counter = 0]
+    B -- Yes --> D[Select mixing time:<br/>X5 = 3s, X6 = 5s, X7 = 8s<br/>Each selection increments loop counter]
+
+    C --> E[Press START X0]
+    D --> E
+
+    E --> F[Green light Y7 ON]
+    F --> G[Extend inlet valve Y1<br/>Fill tank]
+    G --> H{Level Sensor 1 X10<br/>detects 100%?}
+
+    H -- No --> G
+    H -- Yes --> I[Close inlet valve Y2]
+    I --> J[Wait 2 seconds]
+    J --> K[Run DC motor Y5<br/>for selected mixing time]
+
+    K --> L{Additional mixing<br/>cycles remaining?}
+    L -- Yes --> M[Update loop counter]
+    M --> K
+    L -- No --> N[Open dispensing valve Y3]
+
+    N --> O[Fill positioned bottle<br/>with 10% of tank juice]
+    O --> P[Close dispensing valve Y4]
+    P --> Q[Run conveyor Y11<br/>for 2 seconds]
+    Q --> R{Tank empty?<br/>Level Sensor 2 X11}
+
+    R -- No --> N
+    R -- Yes --> S[Close dispensing valve Y4]
+    S --> T[Reset process parameters]
+    T --> A
+```
+
+### Stop and Emergency Functions
+
+```mermaid
+flowchart TD
+    A([Process Running]) --> B{Control input?}
+
+    B -- STOP X1 --> C[Pause current process]
+    C --> D[Red light Y10 ON]
+    D --> E{START X0 pressed?}
+    E -- No --> E
+    E -- Yes --> F[Resume process<br/>from paused state]
+
+    B -- E-STOP X2 --> G[Stop process immediately]
+    G --> H[Red light Y10 ON<br/>Buzzer Y6 ON]
+    H --> I{RESET/HOMING X4 pressed?}
+    I -- No --> I
+    I -- Yes --> J[Reset parameters<br/>Close open valves]
+    J --> K([Return to Ready State])
+```
+
+
 The system operates in two modes: Standard Process and Multi-Cycle Process. Both modes automate tank filling, juice mixing, and bottle dispensing through PLC-controlled sequencing.
 
 ### 1. Standard Process
