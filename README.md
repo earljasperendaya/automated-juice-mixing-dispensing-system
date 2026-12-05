@@ -141,7 +141,41 @@ To accommodate this input behavior, the X1 contact in the ladder program was cha
 
 ## PLC Program
 
-*PLC ladder logic documentation and selected program screenshots to be added.*
+<p align="center">
+  <a href="https://github.com/earljasperendaya/automated-juice-mixing-dispensing-system/blob/28108aeb74b5704cc7a35670ebdc78e19fc0b2d0/Images/PLC%20Ladder%20Logic%20Program/Screenshot%202026-11-22%20222006.png" target="_blank">
+    <img src="https://github.com/earljasperendaya/automated-juice-mixing-dispensing-system/blob/28108aeb74b5704cc7a35670ebdc78e19fc0b2d0/Images/PLC%20Ladder%20Logic%20Program/Screenshot%202026-11-22%20222006.png" width="90%"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/earljasperendaya/automated-juice-mixing-dispensing-system/blob/28108aeb74b5704cc7a35670ebdc78e19fc0b2d0/Images/PLC%20Ladder%20Logic%20Program/Screenshot%202026-11-22%20222036.png" target="_blank">
+    <img src="https://github.com/earljasperendaya/automated-juice-mixing-dispensing-system/blob/28108aeb74b5704cc7a35670ebdc78e19fc0b2d0/Images/PLC%20Ladder%20Logic%20Program/Screenshot%202026-11-22%20222036.png" width="90%"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/earljasperendaya/automated-juice-mixing-dispensing-system/blob/28108aeb74b5704cc7a35670ebdc78e19fc0b2d0/Images/PLC%20Ladder%20Logic%20Program/Screenshot%202026-11-22%20222102.png" target="_blank">
+    <img src="https://github.com/earljasperendaya/automated-juice-mixing-dispensing-system/blob/28108aeb74b5704cc7a35670ebdc78e19fc0b2d0/Images/PLC%20Ladder%20Logic%20Program/Screenshot%202026-11-22%20222102.png" width="90%"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/earljasperendaya/automated-juice-mixing-dispensing-system/blob/28108aeb74b5704cc7a35670ebdc78e19fc0b2d0/Images/PLC%20Ladder%20Logic%20Program/Screenshot%202026-11-22%20222123.png" target="_blank">
+    <img src="https://github.com/earljasperendaya/automated-juice-mixing-dispensing-system/blob/28108aeb74b5704cc7a35670ebdc78e19fc0b2d0/Images/PLC%20Ladder%20Logic%20Program/Screenshot%202026-11-22%20222123.png" width="90%"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/earljasperendaya/automated-juice-mixing-dispensing-system/blob/28108aeb74b5704cc7a35670ebdc78e19fc0b2d0/Images/PLC%20Ladder%20Logic%20Program/Screenshot%202026-11-22%20222147.png" target="_blank">
+    <img src="https://github.com/earljasperendaya/automated-juice-mixing-dispensing-system/blob/28108aeb74b5704cc7a35670ebdc78e19fc0b2d0/Images/PLC%20Ladder%20Logic%20Program/Screenshot%202026-11-22%20222147.png" width="90%"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/earljasperendaya/automated-juice-mixing-dispensing-system/blob/28108aeb74b5704cc7a35670ebdc78e19fc0b2d0/Images/PLC%20Ladder%20Logic%20Program/Screenshot%202026-11-22%20222254.png" target="_blank">
+    <img src="https://github.com/earljasperendaya/automated-juice-mixing-dispensing-system/blob/28108aeb74b5704cc7a35670ebdc78e19fc0b2d0/Images/PLC%20Ladder%20Logic%20Program/Screenshot%202026-11-22%20222254.png" width="90%"/>
+  </a>
+</p>
 
 ## HMI Design
 
