@@ -179,7 +179,11 @@ To accommodate this input behavior, the X1 contact in the ladder program was cha
 
 ## HMI Design
 
-*HMI screenshots and interface descriptions to be added.*
+<p align="center">
+  <a href="https://github.com/earljasperendaya/automated-juice-mixing-dispensing-system/blob/a10cdc5bc2ec10ee4b053d03478c720eb359cc8b/Images/HMI%20Design/HMI_DESIGN.png" target="_blank">
+    <img src="https://github.com/earljasperendaya/automated-juice-mixing-dispensing-system/blob/a10cdc5bc2ec10ee4b053d03478c720eb359cc8b/Images/HMI%20Design/HMI_DESIGN.png" width="90%"/>
+  </a>
+</p>
 
 ## Hardware and Implementation
 
