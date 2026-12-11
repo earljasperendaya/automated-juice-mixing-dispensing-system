@@ -187,7 +187,17 @@ To accommodate this input behavior, the X1 contact in the ladder program was cha
 
 ## Hardware and Implementation
 
-*Hardware setup, component documentation, and testing evidence to be added.*
+<p align="center">
+  <a href="https://github.com/earljasperendaya/automated-juice-mixing-dispensing-system/blob/226a5672e462201cbf6078fd833d1dbcb5832abc/Images/Hardware%20and%20Implementation/PLC%20Trainer.jpg" target="_blank">
+    <img src="https://github.com/earljasperendaya/automated-juice-mixing-dispensing-system/blob/226a5672e462201cbf6078fd833d1dbcb5832abc/Images/Hardware%20and%20Implementation/PLC%20Trainer.jpg" width="90%"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/earljasperendaya/automated-juice-mixing-dispensing-system/blob/226a5672e462201cbf6078fd833d1dbcb5832abc/Images/Hardware%20and%20Implementation/Control%20Panel%20Board.jpg" target="_blank">
+    <img src="https://github.com/earljasperendaya/automated-juice-mixing-dispensing-system/blob/226a5672e462201cbf6078fd833d1dbcb5832abc/Images/Hardware%20and%20Implementation/Control%20Panel%20Board.jpg" width="90%"/>
+  </a>
+</p>
 
 ## Testing and Results
 
@@ -225,7 +235,7 @@ The following documentation will be organized and added to the repository:
 
 A video demonstration of the project is available, showing the PLC trainer setup, connected wiring, output components mounted on the demonstration board, and an explanation of the system's operating sequence.
 
-**Video Demonstration:** [Watch the Project Demonstration](YOUR_VIDEO_LINK_HERE)
+**Video Demonstration Link:** https://drive.google.com/file/d/18F4rIKQbaD37dZSWa1OlpGiErLWb3jXM/view?usp=sharing
 
 ## Future Improvements
 
