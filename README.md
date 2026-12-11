@@ -187,15 +187,51 @@ To accommodate this input behavior, the X1 contact in the ladder program was cha
 
 ## Testing and Results
 
-*Testing procedures, observations, and results to be documented.*
+The PLC program was tested using a physical Mitsubishi FX3U-24MR trainer to demonstrate the system's control sequence and interaction with the available hardware components.
+
+The testing focused on the implementation of the PLC ladder logic, input and output responses, and the programmed sequence for the automated juice mixing and dispensing process.
+
+### Testing Areas
+
+- **PLC Program Execution:** Tested the uploaded ladder logic on the Mitsubishi FX3U-24MR PLC trainer.
+- **Input and Output Control:** Examined the response of the connected input devices and output components based on the programmed control logic.
+- **Process Sequencing:** Evaluated the programmed sequence for tank filling, timed mixing, and bottle dispensing.
+- **HMI Operation:** Developed the GT Designer3 interface for operator controls and process monitoring.
+
+### Results
+
+The project demonstrated the implementation of PLC-based process control using Mitsubishi GX Works2 and an HMI developed through GT Designer3.
+
+Further testing evidence, including actual hardware setup photographs, program screenshots, and observed system responses, will be included in this repository.
 
 ## Project Documentation
 
-*Additional diagrams, technical files, and visual documentation to be added as the repository is developed.*
+This section contains supporting materials related to the design, programming, and implementation of the automated juice mixing and bottle dispensing system.
+
+The following documentation will be organized and added to the repository:
+
+- **System Flowchart:** Visual representation of the complete operating sequence, including standard and multi-cycle processes.
+- **PLC Ladder Logic:** Selected GX Works2 program screenshots and supporting program documentation.
+- **HMI Design:** GT Designer3 interface screenshots showing operator controls, indicators, and process visualization.
+- **I/O Assignment:** List of PLC input and output addresses and their corresponding functions.
+- **Hardware Implementation:** Photographs and descriptions of the Mitsubishi FX3U-24MR trainer and connected components.
+- **Testing Evidence:** Available screenshots and photographs documenting program execution and observed system responses.
+
+## Project Demonstration
+
+A video demonstration of the project is available, showing the PLC trainer setup, connected wiring, output components mounted on the demonstration board, and an explanation of the system's operating sequence.
+
+**Video Demonstration:** [Watch the Project Demonstration](YOUR_VIDEO_LINK_HERE)
 
 ## Future Improvements
 
-*Potential system improvements and additional features to be discussed.*
+Although the project demonstrates PLC-based automation of juice mixing and bottle dispensing, several improvements could further enhance its functionality, monitoring capabilities, and operational reliability.
+
+- **Improved Liquid Measurement:** Implement a more precise liquid-level or flow measurement system to improve dispensing consistency for each bottle.
+- **Enhanced HMI Monitoring:** Add more detailed process information, including production counts, operating status, and system alarms.
+- **Fault Detection and Alarms:** Incorporate additional fault monitoring for sensor failures, abnormal operating conditions, and component malfunctions.
+- **Production Data Monitoring:** Add production counters and operating data to help monitor the number of bottles processed and overall system performance.
+- **Improved Safety Features:** Introduce appropriate safety devices and control measures to improve operator protection during machine operation.
 
 ---
 
